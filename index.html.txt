@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drake Future Portfolio</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f5f7fa;
+}
+header{
+    background:#1f3c88;
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+    font-size:40px;
+}
+section{
+    max-width:900px;
+    margin:auto;
+    padding:30px 20px;
+}
+h2{
+    color:#1f3c88;
+}
+.goals{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    flex:1;
+}
+.social a{
+    display:inline-block;
+    margin:10px;
+    padding:12px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+.whatsapp{background:#25D366;}
+.instagram{background:#e1306c;}
+.tiktok{background:black;}
+.faq{
+    background:white;
+    margin:15px 0;
+    padding:15px;
+    border-radius:8px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+footer{
+    text-align:center;
+    background:#1f3c88;
+    color:white;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Drake Future</h1>
+<p>Visionary Leader | Strategic Thinker</p>
+</header>
+
+<section>
+<h2>Goals</h2>
+
+<div class="goals">
+<div class="card">
+<h3>Presidency</h3>
+<p>I aim to lead with integrity, innovation, and strong governance. My vision is to empower youth, modernize systems, and create sustainable national development.</p>
+</div>
+
+<div class="card">
+<h3>Leadership</h3>
+<p>I focus on building strong leadership skills, inspiring communities, and driving positive transformation in organizations and society.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Social Media & Contact</h2>
+<div class="social">
+<a class="whatsapp" href="https://wa.me/254714251379" target="_blank">WhatsApp</a>
+<a class="instagram" href="https://instagram.com/brandonochieng044" target="_blank">Instagram</a>
+<a class="tiktok" href="https://www.tiktok.com/@itsbrandy" target="_blank">TikTok</a>
+</div>
+</section>
+
+<section>
+<h2>FAQs</h2>
+
+<div class="faq">
+<strong>What makes Drake Future stand out?</strong>
+<p>I combine leadership, technology, and innovation to solve real-world challenges.</p>
+</div>
+
+<div class="faq">
+<strong>What is your professional focus?</strong>
+<p>I focus on governance, entrepreneurship, and digital transformation.</p>
+</div>
+
+<div class="faq">
+<strong>Why should we hire or work with you?</strong>
+<p>I am results-driven, strategic, and committed to excellence in every project.</p>
+</div>
+
+<div class="faq">
+<strong>What is your long-term vision?</strong>
+<p>To lead impactful initiatives that empower communities and shape the future.</p>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Drake Future</p>
+</footer>
+
+</body>
+</html>
